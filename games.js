@@ -28,7 +28,7 @@ window.GAMES = [
     id: 'fly-low',
     status: 'beta',
     name: 'FLY LOW',
-    url: 'https://frannciomar.github.io/fly-low/',
+    url: 'https://frannciomar.github.io/flylow/',
     shots: ['assets/img/flylow-1.webp', 'assets/img/flylow-2.webp', 'assets/img/flylow-3.webp'],
     desc: {
       pt: 'Moto em primeira pessoa numa volta ao mundo de 2.000 km: nascer do sol na serra, deserto, Golden Gate, Nova York na chuva, aurora, Alpes, Paris, pirâmides, Himalaia e Japão. Sem HUD e sem música: só você, a moto e a estrada.',
@@ -36,7 +36,7 @@ window.GAMES = [
       es: 'Moto en primera persona en una vuelta al mundo de 2.000 km: amanecer en la sierra, desierto, Golden Gate, Nueva York bajo la lluvia, aurora, los Alpes, París, las pirámides, el Himalaya y Japón. Sin HUD ni música: solo tú, la moto y la carretera.'
     },
     touch: { pt: 'toque liga a moto · segure para acelerar · arraste para pilotar · toque duplo = câmera lenta · toque no painel = menu · PT/EN/ES', en: 'tap to start · hold to accelerate · drag to steer · double tap = slow motion · tap the dash = menu · PT/EN/ES', es: 'toca para encender · mantén para acelerar · arrastra para conducir · doble toque = cámara lenta · toca el panel = menú · PT/EN/ES' },
-    keys: { pt: 'Espaço/W/↑ acelera · A/D ou ←/→ pilota · S câmera lenta · M modo', en: 'Space/W/↑ accelerate · A/D or ←/→ steer · S slow motion · M mode', es: 'Espacio/W/↑ acelera · A/D o ←/→ conduce · S cámara lenta · M modo' }
+    keys: { pt: 'Espaço/W/↑ acelera · A/D ou ←/→ pilota · S câmera lenta · Q qualidade', en: 'Space/W/↑ accelerate · A/D or ←/→ steer · S slow motion · Q quality', es: 'Espacio/W/↑ acelera · A/D o ←/→ conduce · S cámara lenta · Q calidad' }
   },
   {
     id: 'splash-run',
