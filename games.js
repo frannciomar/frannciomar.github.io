@@ -39,6 +39,20 @@ window.GAMES = [
     keys: { pt: 'Espaço/W/↑ acelera · A/D ou ←/→ pilota · S câmera lenta', en: 'Space/W/↑ accelerate · A/D or ←/→ steer · S slow motion', es: 'Espacio/W/↑ acelera · A/D o ←/→ conduce · S cámara lenta' }
   },
   {
+    id: 'splash-run',
+    status: 'demo',
+    name: 'SPLASH RUN',
+    url: 'https://frannciomar.github.io/splash-run/',
+    shots: ['assets/img/splash-1.webp', 'assets/img/splash-2.webp', 'assets/img/splash-3.webp'],
+    desc: {
+      pt: 'Cinco provas coloridas sobre a água, cada uma com um veículo e um percurso próprio: bicicleta, skate, patinete, pula-pula e patins. Chegue ao arco sem cair. Versão demo, em fase de testes.',
+      en: 'Five colorful courses over water, each with its own vehicle and track: bicycle, skateboard, kick scooter, pogo stick and inline skates. Reach the arch without falling. Demo version, still being tested.',
+      es: 'Cinco pruebas llenas de color sobre el agua, cada una con su vehículo y su recorrido: bicicleta, skate, patinete, pogo saltarín y patines. Llega al arco sin caer. Versión demo, en fase de pruebas.'
+    },
+    touch: { pt: 'arraste no lado esquerdo para equilibrar · botões à direita para acelerar e agir (mudam em cada prova)', en: 'drag on the left side to balance · buttons on the right to speed up and act (they change per course)', es: 'arrastra en el lado izquierdo para equilibrar · botones a la derecha para acelerar y actuar (cambian en cada prueba)' },
+    keys: { pt: 'A/D ou ←/→ equilibra · W/S ou ↑/↓ acelera e freia · Espaço = ação · patins: Z/X patinam, Espaço agacha', en: 'A/D or ←/→ balance · W/S or ↑/↓ speed up and brake · Space = action · skates: Z/X stride, Space crouches', es: 'A/D o ←/→ equilibra · W/S o ↑/↓ acelera y frena · Espacio = acción · patines: Z/X patinan, Espacio agacha' }
+  },
+  {
     id: 'jcl',
     status: 'alpha',
     build: '0.2',
