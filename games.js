@@ -25,6 +25,20 @@ window.GAMES = [
     keys: { pt: 'W/↑ acelera · A/D pilota · Shift/N nitro · com nitro: W/↑ em sequência = empinar, S/↓ segurado = surfar · I/K/J/L: toque = manobra, segure = menu de ações', en: 'W/↑ accelerate · A/D steer · Shift/N nitro · with nitro: tap W/↑ repeatedly = wheelie, hold S/↓ = surf · I/K/J/L: tap = trick, hold = action menu', es: 'W/↑ acelera · A/D conduce · Shift/N nitro · con nitro: pulsa W/↑ varias veces = caballito, mantén S/↓ = surf · I/K/J/L: toque = truco, mantén = menú de acciones' }
   },
   {
+    id: 'fly-low',
+    status: 'beta',
+    name: 'FLY LOW',
+    url: 'https://frannciomar.github.io/fly-low/',
+    shots: ['assets/img/flylow-1.webp', 'assets/img/flylow-2.webp', 'assets/img/flylow-3.webp'],
+    desc: {
+      pt: 'Moto em primeira pessoa numa volta ao mundo de 2.000 km: nascer do sol na serra, deserto, Golden Gate, Nova York na chuva, aurora, Alpes, Paris, pirâmides, Himalaia e Japão. Sem HUD e sem música: só você, a moto e a estrada.',
+      en: 'First-person motorcycle on a 2,000 km trip around the world: sunrise on the mountain pass, desert, Golden Gate, rainy New York, aurora, the Alps, Paris, the pyramids, the Himalaya and Japan. No HUD, no music: just you, the bike and the road.',
+      es: 'Moto en primera persona en una vuelta al mundo de 2.000 km: amanecer en la sierra, desierto, Golden Gate, Nueva York bajo la lluvia, aurora, los Alpes, París, las pirámides, el Himalaya y Japón. Sin HUD ni música: solo tú, la moto y la carretera.'
+    },
+    touch: { pt: 'toque liga a moto · segure para acelerar · arraste para pilotar · solte em alta = câmera lenta', en: 'tap to start · hold to accelerate · drag to steer · release at speed = slow motion', es: 'toca para encender · mantén para acelerar · arrastra para conducir · suelta a alta velocidad = cámara lenta' },
+    keys: { pt: 'Espaço/W/↑ acelera · A/D ou ←/→ pilota', en: 'Space/W/↑ accelerate · A/D or ←/→ steer', es: 'Espacio/W/↑ acelera · A/D o ←/→ conduce' }
+  },
+  {
     id: 'jcl',
     status: 'alpha',
     build: '0.2',
