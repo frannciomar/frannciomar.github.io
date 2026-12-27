@@ -29,6 +29,7 @@ window.GAMES = [
     status: 'beta',
     name: 'FLY LOW',
     url: 'https://frannciomar.github.io/flylow/',
+    cta: { pt: 'Conhecer o jogo', en: 'Discover the game', es: 'Conocer el juego' },
     shots: ['assets/img/flylow-1.webp', 'assets/img/flylow-2.webp', 'assets/img/flylow-3.webp'],
     desc: {
       pt: 'Moto em primeira pessoa numa volta ao mundo de 2.000 km: nascer do sol na serra, deserto, Golden Gate, Nova York na chuva, aurora, Alpes, Paris, pirâmides, Himalaia e Japão. Sem HUD e sem música: só você, a moto e a estrada.',
