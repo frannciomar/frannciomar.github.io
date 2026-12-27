@@ -18,3 +18,4 @@ body.fly{--or:#d3122a;--or2:#ff4a5e;--cy:#f1d9a8;--ink:#0a0708;--ink2:#141012;--
 @media (min-width:700px){.gallery{grid-template-columns:repeat(4,1fr)}.fly .cta{grid-template-columns:repeat(2,minmax(0,300px))}}
 @media (min-width:900px){.fly .hero .media.teaser{width:min(100%,calc(80svh * .5625),420px)}}
 @media (max-width:899px){.fly .hero .copy{order:-1}}
+.fly #bSound{right:auto;left:10px}

@@ -12,11 +12,11 @@
 <meta property="og:title" content="FLYLOW RISING — sem HUD, só a estrada">
 <meta property="og:description" content="Moto em primeira pessoa numa volta ao mundo de 2.000 km. Jogue grátis no navegador. By Franciomar Silva.">
 <meta property="og:url" content="https://frannciomar.github.io/flylow/">
-<meta property="og:image" content="https://frannciomar.github.io/flylow/img/og.jpg">
+<meta property="og:image" content="https://frannciomar.github.io/flylow/img/og2.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.ico">
 <link rel="stylesheet" href="../assets/site.css">
-<link rel="stylesheet" href="flylow.css">
+<link rel="stylesheet" href="flylow.css?v=2">
 </head>
 <body class="fly">
 <header class="top">
@@ -30,9 +30,10 @@
 <main>
 <div class="wrap hero">
   <div class="media teaser">
-    <video id="teaser" src="teaser.mp4" poster="img/poster.jpg" muted loop playsinline preload="metadata" aria-label="FLYLOW RISING"></video>
-    <span class="badge" data-i="badge">BETA · BUILD 9.1</span>
+    <video id="teaser" src="teaser.mp4?v=2" poster="img/poster2.jpg" muted loop playsinline preload="metadata" aria-label="FLYLOW RISING"></video>
+    <span class="badge" data-i="badge">BETA · BUILD 10</span>
     <button class="tap" type="button" id="bVideo" hidden>Pausar</button>
+    <button class="tap" type="button" id="bSound" aria-pressed="false">Ativar som</button>
   </div>
   <div class="copy">
     <h1>FLYLOW <em>RISING</em></h1>
@@ -50,14 +51,14 @@
   <h2 data-i="sh">Imagens do jogo</h2>
   <p class="lead" data-i="slead">Capturas do próprio jogo.</p>
   <div class="gallery">
-    <figure><img src="img/flylow-reta.webp" width="405" height="720" loading="lazy" alt="Reta aberta a mais de 400 km/h" data-i-alt="s0"><figcaption data-i="s0">Reta aberta a mais de 400 km/h</figcaption></figure>
-    <figure><img src="img/flylow-tempestade.webp" width="405" height="720" loading="lazy" alt="Tempestade na serra" data-i-alt="s1"><figcaption data-i="s1">Tempestade na serra</figcaption></figure>
-    <figure><img src="img/flylow-tunel.webp" width="405" height="720" loading="lazy" alt="Túnel através da montanha" data-i-alt="s2"><figcaption data-i="s2">Túnel através da montanha</figcaption></figure>
-    <figure><img src="img/flylow-novayork.webp" width="405" height="720" loading="lazy" alt="Nova York, noite de chuva" data-i-alt="s3"><figcaption data-i="s3">Nova York, noite de chuva</figcaption></figure>
-    <figure><img src="img/flylow-paris.webp" width="405" height="720" loading="lazy" alt="Paris e os viadutos" data-i-alt="s4"><figcaption data-i="s4">Paris e os viadutos</figcaption></figure>
-    <figure><img src="img/flylow-policia.webp" width="405" height="720" loading="lazy" alt="Perseguição policial" data-i-alt="s5"><figcaption data-i="s5">Perseguição policial</figcaption></figure>
-    <figure><img src="img/flylow-camera-lenta.webp" width="405" height="720" loading="lazy" alt="Câmera lenta com as gotas paradas no ar" data-i-alt="s6"><figcaption data-i="s6">Câmera lenta com as gotas paradas no ar</figcaption></figure>
-    <figure><img src="img/flylow-batida.webp" width="405" height="720" loading="lazy" alt="A batida, peça por peça" data-i-alt="s7"><figcaption data-i="s7">A batida, peça por peça</figcaption></figure>
+    <figure><img src="img/flylow2-largada.jpg" width="405" height="720" loading="lazy" alt="Acelere parado e sinta o motor" data-i-alt="s0"><figcaption data-i="s0">Acelere parado e sinta o motor</figcaption></figure>
+    <figure><img src="img/flylow2-rio.jpg" width="405" height="720" loading="lazy" alt="Costurando o trânsito no Rio" data-i-alt="s1"><figcaption data-i="s1">Costurando o trânsito no Rio</figcaption></figure>
+    <figure><img src="img/flylow2-lamina.jpg" width="405" height="720" loading="lazy" alt="Grou biônico na costa da Califórnia" data-i-alt="s2"><figcaption data-i="s2">Grou biônico na costa da Califórnia</figcaption></figure>
+    <figure><img src="img/flylow2-raio.jpg" width="405" height="720" loading="lazy" alt="Raio em Nova York" data-i-alt="s3"><figcaption data-i="s3">Raio em Nova York</figcaption></figure>
+    <figure><img src="img/flylow2-tubarao.jpg" width="405" height="720" loading="lazy" alt="Tubarão no túnel da Noruega" data-i-alt="s4"><figcaption data-i="s4">Tubarão no túnel da Noruega</figcaption></figure>
+    <figure><img src="img/flylow2-policia.jpg" width="405" height="720" loading="lazy" alt="Perseguição policial em Paris" data-i-alt="s5"><figcaption data-i="s5">Perseguição policial em Paris</figcaption></figure>
+    <figure><img src="img/flylow2-lenta.jpg" width="405" height="720" loading="lazy" alt="Câmera lenta, gotas no ar" data-i-alt="s6"><figcaption data-i="s6">Câmera lenta, gotas no ar</figcaption></figure>
+    <figure><img src="img/flylow2-batida.jpg" width="405" height="720" loading="lazy" alt="A batida, peça por peça" data-i-alt="s7"><figcaption data-i="s7">A batida, peça por peça</figcaption></figure>
   </div>
 </section>
 <section class="wrap sec" id="jogar">
@@ -79,6 +80,6 @@
   <nav aria-label="Rodapé"><a href="../privacidade.html" data-i="priv">Privacidade</a><a href="../termos.html" data-i="terms">Termos</a><a href="https://instagram.com/frannciomar" target="_blank" rel="noopener" data-i="contact">Contato (Instagram)</a></nav>
   <div>© 2026 Franciomar Silva · FLYLOW RISING · <span data-i="made">feito no Brasil</span></div>
 </div></footer>
-<script src="flylow.js"></script>
+<script src="flylow.js?v=2"></script>
 </body>
 </html>
