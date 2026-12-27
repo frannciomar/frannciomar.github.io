@@ -35,8 +35,8 @@ window.GAMES = [
       en: 'First-person motorcycle on a 2,000 km trip around the world: sunrise on the mountain pass, desert, Golden Gate, rainy New York, aurora, the Alps, Paris, the pyramids, the Himalaya and Japan. No HUD, no music: just you, the bike and the road.',
       es: 'Moto en primera persona en una vuelta al mundo de 2.000 km: amanecer en la sierra, desierto, Golden Gate, Nueva York bajo la lluvia, aurora, los Alpes, París, las pirámides, el Himalaya y Japón. Sin HUD ni música: solo tú, la moto y la carretera.'
     },
-    touch: { pt: 'toque liga a moto · segure para acelerar · arraste para pilotar · solte em alta = câmera lenta', en: 'tap to start · hold to accelerate · drag to steer · release at speed = slow motion', es: 'toca para encender · mantén para acelerar · arrastra para conducir · suelta a alta velocidad = cámara lenta' },
-    keys: { pt: 'Espaço/W/↑ acelera · A/D ou ←/→ pilota', en: 'Space/W/↑ accelerate · A/D or ←/→ steer', es: 'Espacio/W/↑ acelera · A/D o ←/→ conduce' }
+    touch: { pt: 'toque liga a moto · segure para acelerar · arraste para pilotar · toque duplo = câmera lenta · toque no painel = menu', en: 'tap to start · hold to accelerate · drag to steer · double tap = slow motion · tap the dash = menu', es: 'toca para encender · mantén para acelerar · arrastra para conducir · doble toque = cámara lenta · toca el panel = menú' },
+    keys: { pt: 'Espaço/W/↑ acelera · A/D ou ←/→ pilota · S câmera lenta', en: 'Space/W/↑ accelerate · A/D or ←/→ steer · S slow motion', es: 'Espacio/W/↑ acelera · A/D o ←/→ conduce · S cámara lenta' }
   },
   {
     id: 'jcl',
