@@ -6,8 +6,10 @@ window.GAMES = [
   {
     id: 'everest-motor-bike',
     status: 'beta',
+    build: '6.5',
     name: 'Everest Motorbike',
-    url: (window.SITE || {}).GAME_URL,
+    url: 'everest/',
+    cta: { pt: 'Conhecer o jogo', en: 'Discover the game', es: 'Conocer el juego' },
     // lojas onde a versão completa vai sair (só rótulos "em breve", sem link, até existirem as páginas das lojas)
     platforms: [
       { name: 'Google Play' },
@@ -43,6 +45,7 @@ window.GAMES = [
   {
     id: 'splash-run',
     status: 'beta',
+    build: '1.0',
     name: 'SPLASH RUN',
     url: 'https://frannciomar.github.io/splash-run/',
     shots: ['assets/img/splash-1.webp', 'assets/img/splash-2.webp', 'assets/img/splash-3.webp'],

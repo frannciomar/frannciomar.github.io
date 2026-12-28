@@ -1,4 +1,4 @@
-// EVEREST MOTORBIKE — landing (sem dependências). Links em config.js, jogos em games.js, anúncios em ads-config.js.
+// FRANCIOMAR GAMES — landing (sem dependências). Links em config.js, jogos em games.js, anúncios em ads-config.js.
 (function () {
   'use strict';
   var S = window.SITE || {}, ADS = window.ADS || {}, D = document, $ = function (id) { return D.getElementById(id); };
@@ -6,7 +6,7 @@
 
   // ---------- idiomas ----------
   var T = {
-    pt: { 'skip': 'Pular para os jogos', 'ig.msg': 'Você está no navegador do <b>Instagram</b>. Para jogar melhor e instalar, toque em <b>⋯</b> (canto superior) e escolha <b>“Abrir no navegador”</b>.', 'ig.open': 'Abrir no Chrome', 'copy': 'Copiar link', 'copied': 'Link copiado!', 'copyFail': 'Copie o link: ',
+    pt: { 'home.sub': "Jogos que eu faço sozinho. Escolha um e jogue grátis no navegador, no celular ou no PC.", 'home.p1': "Faço tudo sozinho. Os jogos ainda estão em teste, e a sua opinião ajuda muito.", 'home.pix': "Os jogos são grátis. Se curtiu, qualquer valor ajuda a manter os projetos. Doação voluntária: não dá direito a nada nos jogos.", 'home.pixtxt': "Os jogos são grátis. Se curtiu, qualquer valor ajuda — doação voluntária, não dá direito a nada.", 'all': "Ver todos os meus games", 'skip.c': "Pular para os controles", 'skip': 'Pular para os jogos', 'ig.msg': 'Você está no navegador do <b>Instagram</b>. Para jogar melhor e instalar, toque em <b>⋯</b> (canto superior) e escolha <b>“Abrir no navegador”</b>.', 'ig.open': 'Abrir no Chrome', 'copy': 'Copiar link', 'copied': 'Link copiado!', 'copyFail': 'Copie o link: ',
       'hero.aria': 'Jogar Everest Motorbike agora', 'hero.alt': 'Piloto de moto descendo o Everest na neve com nitro, cena do jogo Everest Motorbike', 'hero.tap': 'Toque para jogar', 'hero.h1': 'Desça o Everest <em>de moto</em>', 'hero.sub': 'Avalanche, queda de 650 m pelas nuvens, onda gigante e surfe na lava. Direto no navegador, sem baixar nada.',
       'cta.play': 'Jogar agora', 'cta.free': '(GRÁTIS)', 'cta.install': 'Instalar no celular', 'f.km': '25,9 km de descida', 'f.dev': 'Celular e PC', 'f.lang': 'PT · EN · ES', 'ad': 'Publicidade',
       'games.h': 'Meus games em desenvolvimento', 'games.lead': 'Faço tudo sozinho: código, mundo 3D low poly e trilha sonora. Jogue as versões de teste e me conte o que achou.', 'g.play': 'Jogar', 'g.alpha': 'ALFA', 'g.soon': 'EM BREVE', 'g.touch': 'Celular', 'g.keys': 'PC', 'g.shot': 'Captura do jogo',
@@ -21,7 +21,7 @@
       'in.ig': ['Toque em <b>⋯</b> no canto superior desta tela.', 'Escolha <b>“Abrir no navegador”</b> (Chrome ou Safari).', 'Lá, toque de novo em <b>Instalar no celular</b>.'],
       'in.pc': ['Abra o jogo (botão abaixo).', 'No Chrome ou Edge, clique no ícone <b>Instalar</b> {plus} na barra de endereço.', 'No celular: abra este site pelo navegador e toque em Instalar.'],
       'cs.msg': 'Este site mostra anúncios do Google para manter os jogos gratuitos. Podemos usar cookies para anúncios personalizados?', 'cs.yes': 'Aceitar', 'cs.no': 'Recusar', 'cs.more': 'Política de privacidade', '404.h': 'Caiu da montanha!', '404.p': 'Esta página não existe. Volte para a trilha:' },
-    en: { 'skip': 'Skip to games', 'ig.msg': 'You are in the <b>Instagram</b> browser. To play better and install, tap <b>⋯</b> (top corner) and choose <b>“Open in browser”</b>.', 'ig.open': 'Open in Chrome', 'copy': 'Copy link', 'copied': 'Link copied!', 'copyFail': 'Copy the link: ',
+    en: { 'home.sub': "Games I make on my own. Pick one and play free in your browser, on phone or PC.", 'home.p1': "I make everything myself. The games are still in testing, and your feedback helps a lot.", 'home.pix': "The games are free. If you enjoyed them, any amount helps keep the projects going. Voluntary donation: it unlocks nothing in the games.", 'home.pixtxt': "The games are free. If you enjoyed them, any amount helps — a voluntary donation that gives you nothing in return.", 'all': "See all my games", 'skip.c': "Skip to controls", 'skip': 'Skip to games', 'ig.msg': 'You are in the <b>Instagram</b> browser. To play better and install, tap <b>⋯</b> (top corner) and choose <b>“Open in browser”</b>.', 'ig.open': 'Open in Chrome', 'copy': 'Copy link', 'copied': 'Link copied!', 'copyFail': 'Copy the link: ',
       'hero.aria': 'Play Everest Motorbike now', 'hero.alt': 'Rider going down Mount Everest on a dirt bike with nitro, scene from the game Everest Motorbike', 'hero.tap': 'Tap to play', 'hero.h1': 'Ride down Everest <em>on a dirt bike</em>', 'hero.sub': 'Avalanche, a 650 m drop through the clouds, a giant wave and lava surfing. Right in your browser, nothing to download.',
       'cta.play': 'Play now', 'cta.free': '(FREE)', 'cta.install': 'Install on phone', 'f.km': '25.9 km descent', 'f.dev': 'Phone & PC', 'f.lang': 'PT · EN · ES', 'ad': 'Advertisement',
       'games.h': 'My games in development', 'games.lead': 'I make everything myself: code, low-poly 3D world and soundtrack. Play the test builds and tell me what you think.', 'g.play': 'Play', 'g.alpha': 'ALPHA', 'g.soon': 'COMING SOON', 'g.touch': 'Phone', 'g.keys': 'PC', 'g.shot': 'Game screenshot',
@@ -36,7 +36,7 @@
       'in.ig': ['Tap <b>⋯</b> in the top corner of this screen.', 'Choose <b>“Open in browser”</b> (Chrome or Safari).', 'There, tap <b>Install on phone</b> again.'],
       'in.pc': ['Open the game (button below).', 'In Chrome or Edge, click the <b>Install</b> icon {plus} in the address bar.', 'On a phone: open this site in the browser and tap Install.'],
       'cs.msg': 'This site shows Google ads to keep the games free. May we use cookies for personalised ads?', 'cs.yes': 'Accept', 'cs.no': 'Decline', 'cs.more': 'Privacy policy', '404.h': 'You fell off the mountain!', '404.p': 'This page does not exist. Back to the trail:' },
-    es: { 'skip': 'Saltar a los juegos', 'ig.msg': 'Estás en el navegador de <b>Instagram</b>. Para jugar mejor e instalar, toca <b>⋯</b> (esquina superior) y elige <b>“Abrir en el navegador”</b>.', 'ig.open': 'Abrir en Chrome', 'copy': 'Copiar enlace', 'copied': '¡Enlace copiado!', 'copyFail': 'Copia el enlace: ',
+    es: { 'home.sub': "Juegos que hago yo solo. Elige uno y juega gratis en el navegador, en el móvil o en PC.", 'home.p1': "Lo hago todo yo. Los juegos aún están en prueba y tu opinión ayuda mucho.", 'home.pix': "Los juegos son gratis. Si te gustaron, cualquier importe ayuda a mantener los proyectos. Donación voluntaria: no da derecho a nada en los juegos.", 'home.pixtxt': "Los juegos son gratis. Si te gustaron, cualquier importe ayuda: donación voluntaria, no da derecho a nada.", 'all': "Ver todos mis juegos", 'skip.c': "Saltar a los controles", 'skip': 'Saltar a los juegos', 'ig.msg': 'Estás en el navegador de <b>Instagram</b>. Para jugar mejor e instalar, toca <b>⋯</b> (esquina superior) y elige <b>“Abrir en el navegador”</b>.', 'ig.open': 'Abrir en Chrome', 'copy': 'Copiar enlace', 'copied': '¡Enlace copiado!', 'copyFail': 'Copia el enlace: ',
       'hero.aria': 'Jugar Everest Motorbike ahora', 'hero.alt': 'Piloto bajando el Everest en moto por la nieve con nitro, escena del juego Everest Motorbike', 'hero.tap': 'Toca para jugar', 'hero.h1': 'Baja el Everest <em>en moto</em>', 'hero.sub': 'Avalancha, caída de 650 m entre las nubes, ola gigante y surf en la lava. Directo en el navegador, sin descargar nada.',
       'cta.play': 'Jugar ahora', 'cta.free': '(GRATIS)', 'cta.install': 'Instalar en el móvil', 'f.km': '25,9 km de descenso', 'f.dev': 'Móvil y PC', 'f.lang': 'PT · EN · ES', 'ad': 'Publicidad',
       'games.h': 'Mis juegos en desarrollo', 'games.lead': 'Lo hago todo yo: código, mundo 3D low poly y banda sonora. Juega las versiones de prueba y cuéntame qué te parecen.', 'g.play': 'Jugar', 'g.alpha': 'ALFA', 'g.soon': 'PRÓXIMAMENTE', 'g.touch': 'Móvil', 'g.keys': 'PC', 'g.shot': 'Captura del juego',
@@ -127,7 +127,8 @@
     var old = function () { try { var a = D.createElement('textarea'); a.value = txt; a.setAttribute('readonly', ''); a.style.cssText = 'position:fixed;opacity:0'; (D.querySelector('dialog[open]') || D.body).appendChild(a); a.select(); a.setSelectionRange(0, 9999); var r = D.execCommand('copy'); a.remove(); r ? ok() : fail(); } catch (e) { fail(); } };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(ok, old); else old();
   }
-  function copy() { var url = S.GAME_URL || location.href; copyText(url, function () { toast(t('copied')); }, function () { toast(t('copyFail') + url); }); }
+  var HOME = D.body.hasAttribute('data-home'), SHARE = HOME ? 'https://frannciomar.github.io/' : S.GAME_URL;
+  function copy() { var url = SHARE || location.href; copyText(url, function () { toast(t('copied')); }, function () { toast(t('copyFail') + url); }); }
   D.querySelectorAll('[data-copy]').forEach(function (b) { b.addEventListener('click', copy); });
 
   // ---------- instalar ----------
@@ -150,7 +151,7 @@
   if ($('dlgX')) $('dlgX').addEventListener('click', function () { var d = $('dlg'); d.close ? d.close() : d.removeAttribute('open'); });
   if ($('dlg')) $('dlg').addEventListener('click', function (e) { if (e.target === this && this.close) this.close(); });
   if (IG) { D.documentElement.classList.add('ig');
-    var o = $('igOpen'); if (o && (AND || q.get('ig') === '1') && S.GAME_URL) { o.hidden = false; o.href = 'intent://' + S.GAME_URL.replace(/^https?:\/\//, '') + '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(S.GAME_URL) + ';end'; } }
+    var o = $('igOpen'); if (o && (AND || q.get('ig') === '1') && SHARE) { o.hidden = false; o.href = 'intent://' + SHARE.replace(/^https?:\/\//, '') + '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(SHARE) + ';end'; } }
 
   // ---------- doação por Pix (config.js > PIX; independe dos anúncios) ----------
   var PX = S.PIX || {}, pixCode = '';
