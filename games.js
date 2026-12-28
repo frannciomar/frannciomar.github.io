@@ -104,5 +104,21 @@ window.GAMES = [
       es: 'Observan. Esperan. Supervivencia sigilosa en una isla donde los depredadores piensan, con estilo retro. Nombre provisional, demo en preparación. Imágenes: arte conceptual.'
     }
   },
+  {
+    id: 'petal-and-crumb',
+    status: 'beta',
+    build: '1.0',
+    name: 'PETAL & CRUMB',
+    url: 'petalandcrumb/',
+    cta: { pt: 'Conhecer o jogo', en: 'Discover the game', es: 'Conocer el juego' },
+    shots: ['assets/img/petal-1.jpg', 'assets/img/petal-2.jpg', 'assets/img/petal-3.jpg'],
+    desc: {
+      pt: 'Um simulador de confeitaria em primeira pessoa: asse, confeite, modele flores de açúcar e atravesse a história dos bolos numa bancada de mestre. Modos HISTÓRIA e CRIADOR. Versão beta.',
+      en: 'A first-person cake decorating simulator: bake, frost, model sugar flowers and travel through the history of cakes on a master baker\'s bench. STORY and CREATOR modes. Beta version.',
+      es: 'Un simulador de repostería en primera persona: hornea, decora, modela flores de azúcar y recorre la historia de las tartas en una mesa de maestro. Modos HISTORIA y CREADOR. Versión beta.'
+    },
+    touch: { pt: 'tudo com o dedo nos utensílios · deslize de lado pela bancada · toque no livro para receitas · PT/EN/ES', en: 'everything by finger on the tools · swipe along the bench · tap the book for recipes · PT/EN/ES', es: 'todo con el dedo sobre los utensilios · desliza por la mesa · toca el libro para las recetas · PT/EN/ES' },
+    keys: { pt: 'mouse · setas percorrem a bancada · rodinha aproxima', en: 'mouse · arrows move along the bench · wheel zooms', es: 'ratón · flechas recorren la mesa · la rueda acerca' }
+  },
   { id: 'novo-2', status: 'soon', name: { pt: 'Em segredo', en: 'Top secret', es: 'En secreto' }, desc: { pt: 'Uma ideia maluca de cada vez.', en: 'One crazy idea at a time.', es: 'Una idea loca a la vez.' } }
 ];
