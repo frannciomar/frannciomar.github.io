@@ -60,7 +60,7 @@ window.GAMES = [
   {
     id: 'will-it-fry',
     status: 'beta',
-    build: '1.3',
+    build: '1.4',
     name: 'WILL IT FRY?',
     url: 'willitfry/',
     cta: { pt: 'Conhecer o jogo', en: 'Discover the game', es: 'Conocer el juego' },
