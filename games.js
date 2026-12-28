@@ -33,9 +33,9 @@ window.GAMES = [
     cta: { pt: 'Conhecer o jogo', en: 'Discover the game', es: 'Conocer el juego' },
     shots: ['assets/img/flylow-1.webp', 'assets/img/flylow-2.webp', 'assets/img/flylow-3.webp'],
     desc: {
-      pt: 'Moto em primeira pessoa numa volta ao mundo de 2.000 km: nascer do sol na serra, deserto, Golden Gate, Nova York na chuva, aurora, Alpes, Paris, pirâmides, Himalaia e Japão. Sem HUD e sem música: só você, a moto e a estrada.',
-      en: 'First-person motorcycle on a 2,000 km trip around the world: sunrise on the mountain pass, desert, Golden Gate, rainy New York, aurora, the Alps, Paris, the pyramids, the Himalaya and Japan. No HUD, no music: just you, the bike and the road.',
-      es: 'Moto en primera persona en una vuelta al mundo de 2.000 km: amanecer en la sierra, desierto, Golden Gate, Nueva York bajo la lluvia, aurora, los Alpes, París, las pirámides, el Himalaya y Japón. Sin HUD ni música: solo tú, la moto y la carretera.'
+      pt: 'Moto em primeira pessoa numa volta ao mundo de 2.000 km: nascer do sol na serra, deserto, Golden Gate, Nova York na chuva, aurora, Alpes, Paris, pirâmides, Himalaia e Japão. Sem HUD: só você, a moto e a estrada, com as suas músicas no painel se quiser.',
+      en: 'First-person motorcycle on a 2,000 km trip around the world: sunrise on the mountain pass, desert, Golden Gate, rainy New York, aurora, the Alps, Paris, the pyramids, the Himalaya and Japan. No HUD: just you, the bike and the road, with your own songs on the dash if you like.',
+      es: 'Moto en primera persona en una vuelta al mundo de 2.000 km: amanecer en la sierra, desierto, Golden Gate, Nueva York bajo la lluvia, aurora, los Alpes, París, las pirámides, el Himalaya y Japón. Sin HUD: solo tú, la moto y la carretera, con tus canciones en el panel si quieres.'
     },
     touch: { pt: 'toque liga a moto · segure para acelerar · arraste para pilotar · toque duplo = câmera lenta · toque no painel = menu · PT/EN/ES', en: 'tap to start · hold to accelerate · drag to steer · double tap = slow motion · tap the dash = menu · PT/EN/ES', es: 'toca para encender · mantén para acelerar · arrastra para conducir · doble toque = cámara lenta · toca el panel = menú · PT/EN/ES' },
     keys: { pt: 'Espaço/W/↑ acelera · A/D ou ←/→ pilota · S câmera lenta · Q qualidade', en: 'Space/W/↑ accelerate · A/D or ←/→ steer · S slow motion · Q quality', es: 'Espacio/W/↑ acelera · A/D o ←/→ conduce · S cámara lenta · Q calidad' }
