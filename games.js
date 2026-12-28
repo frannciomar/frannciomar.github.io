@@ -74,6 +74,22 @@ window.GAMES = [
     keys: { pt: 'mouse · Espaço arremessa · setas trocam de área · rodinha regula o fogo · Esc abre o menu', en: 'mouse · Space tosses · arrows change area · wheel sets the heat · Esc opens the menu', es: 'ratón · Espacio lanza · flechas cambian de zona · la rueda regula el fuego · Esc abre el menú' }
   },
   {
+    id: 'canforge',
+    status: 'beta',
+    build: '1.0',
+    name: 'CANFORGE',
+    url: 'canforge/',
+    cta: { pt: 'Conhecer o jogo', en: 'Discover the game', es: 'Conocer el juego' },
+    shots: ['assets/img/canforge-1.jpg', 'assets/img/canforge-2.jpg', 'assets/img/canforge-3.jpg'],
+    desc: {
+      pt: 'Uma bancada de artesanato em primeira pessoa: abra latas, alise a chapa, corte, dobre e monte carros, aviões, barcos, trens e criaturas. Modos História e Criador. Versão beta.',
+      en: 'A first-person craft bench: open cans, flatten the sheet, cut, fold and build cars, planes, boats, trains and creatures. Story and Creator modes. Beta version.',
+      es: 'Un banco de artesanía en primera persona: abre latas, alisa la chapa, corta, dobla y arma autos, aviones, barcos, trenes y criaturas. Modos Historia y Creador. Versión beta.'
+    },
+    touch: { pt: 'tudo com o dedo nas latas, ferramentas e peças · deslize para trocar de bancada · PT/EN/ES', en: 'everything by finger on cans, tools and parts · swipe to change bench · PT/EN/ES', es: 'todo con el dedo sobre latas, herramientas y piezas · desliza para cambiar de banco · PT/EN/ES' },
+    keys: { pt: 'mouse · A/D trocam de bancada · rodinha gira o tapete', en: 'mouse · A/D change bench · wheel turns the mat', es: 'ratón · A/D cambian de banco · la rueda gira el tapete' }
+  },
+  {
     id: 'jcl',
     status: 'alpha',
     build: '0.2',
