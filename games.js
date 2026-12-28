@@ -55,6 +55,22 @@ window.GAMES = [
     keys: { pt: 'A/D ou ←/→ equilibra · W/S ou ↑/↓ acelera e freia · Espaço = ação · patins: Z/X patinam, Espaço agacha', en: 'A/D or ←/→ balance · W/S or ↑/↓ speed up and brake · Space = action · skates: Z/X stride, Space crouches', es: 'A/D o ←/→ equilibra · W/S o ↑/↓ acelera y frena · Espacio = acción · patines: Z/X patinan, Espacio agacha' }
   },
   {
+    id: 'will-it-fry',
+    status: 'beta',
+    build: '1.0',
+    name: 'WILL IT FRY?',
+    url: 'willitfry/',
+    cta: { pt: 'Conhecer o jogo', en: 'Discover the game', es: 'Conocer el juego' },
+    shots: ['assets/img/fry-1.jpg', 'assets/img/fry-2.jpg', 'assets/img/fry-3.jpg'],
+    desc: {
+      pt: 'Um fogão industrial, uma frigideira e uma geladeira cheia de coisas que ninguém deveria fritar. Vire no ar, apague o fogo, corte, monte o prato e esfregue a frigideira queimada até brilhar. Em primeira pessoa. Versão beta.',
+      en: 'One industrial burner, one pan and a fridge full of things nobody should ever fry. Flip in mid-air, put out fires, slice, plate and scrub the burnt pan until it shines. First person. Beta version.',
+      es: 'Un fogón industrial, una sartén y una nevera llena de cosas que nadie debería freír. Voltea en el aire, apaga el fuego, corta, arma el plato y friega la sartén quemada hasta que brille. En primera persona. Versión beta.'
+    },
+    touch: { pt: 'tudo com o dedo nos utensílios · segure o cabo e dê um tranco para virar · deslize para trocar de área · PT/EN/ES', en: 'everything by finger on the utensils · hold the handle and flick to flip · swipe to change area · PT/EN/ES', es: 'todo con el dedo sobre los utensilios · sujeta el mango y da un tirón para voltear · desliza para cambiar de zona · PT/EN/ES' },
+    keys: { pt: 'mouse · Espaço arremessa · setas trocam de área · rodinha regula o fogo · Esc abre o menu', en: 'mouse · Space tosses · arrows change area · wheel sets the heat · Esc opens the menu', es: 'ratón · Espacio lanza · flechas cambian de zona · la rueda regula el fuego · Esc abre el menú' }
+  },
+  {
     id: 'jcl',
     status: 'alpha',
     build: '0.2',
