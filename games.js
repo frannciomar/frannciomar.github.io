@@ -107,7 +107,7 @@ window.GAMES = [
   {
     id: 'petal-and-crumb',
     status: 'beta',
-    build: '1.0',
+    build: '2.0',
     name: 'PETAL & CRUMB',
     url: 'petalandcrumb/',
     cta: { pt: 'Conhecer o jogo', en: 'Discover the game', es: 'Conocer el juego' },
