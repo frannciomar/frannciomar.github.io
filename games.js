@@ -28,7 +28,7 @@ window.GAMES = [
     id: 'fly-low',
     status: 'beta',
     name: 'FLYLOW RISING',
-    build: 10.2,
+    build: 10.3,
     url: 'https://frannciomar.github.io/flylow/',
     cta: { pt: 'Conhecer o jogo', en: 'Discover the game', es: 'Conocer el juego' },
     shots: ['assets/img/flylow-1.webp', 'assets/img/flylow-2.webp', 'assets/img/flylow-3.webp'],
