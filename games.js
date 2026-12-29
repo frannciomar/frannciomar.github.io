@@ -120,5 +120,21 @@ window.GAMES = [
     touch: { pt: 'tudo com o dedo nos utensílios · deslize de lado pela bancada · toque no livro para receitas · PT/EN/ES', en: 'everything by finger on the tools · swipe along the bench · tap the book for recipes · PT/EN/ES', es: 'todo con el dedo sobre los utensilios · desliza por la mesa · toca el libro para las recetas · PT/EN/ES' },
     keys: { pt: 'mouse · setas percorrem a bancada · rodinha aproxima', en: 'mouse · arrows move along the bench · wheel zooms', es: 'ratón · flechas recorren la mesa · la rueda acerca' }
   },
+  {
+    id: 'skyscraper-downhill',
+    status: 'beta',
+    build: '1.0',
+    name: 'Skyscraper Extreme Downhill',
+    url: 'skyscraperdownhill/',
+    cta: { pt: 'Conhecer o jogo', en: 'Discover the game', es: 'Conocer el juego' },
+    shots: ['assets/img/skyscraper-1.webp', 'assets/img/skyscraper-2.webp', 'assets/img/skyscraper-3.webp'],
+    desc: {
+      pt: 'Salte de bike de um helicóptero e desça um arranha-céu em obra: salas, escadas, guindastes, saltos de um prédio a outro e manobras no ar. Primeira pessoa e sem HUD. Versão beta.',
+      en: 'Jump your bike out of a helicopter and ride down a skyscraper under construction: rooms, stairs, cranes, building-to-building jumps and mid-air tricks. First person, no HUD. Beta version.',
+      es: 'Salta en bici desde un helicóptero y baja un rascacielos en obras: salas, escaleras, grúas, saltos de un edificio a otro y trucos en el aire. Primera persona y sin HUD. Versión beta.'
+    },
+    touch: { pt: 'segure para pedalar · arraste para virar · solte para frear · no ar: arraste = manobra · toque no painel = menu', en: 'hold to pedal · drag to steer · release to brake · in the air: drag = trick · tap the dash = menu', es: 'mantén para pedalear · arrastra para girar · suelta para frenar · en el aire: arrastra = truco · toca el panel = menú' },
+    keys: { pt: 'Espaço/W/↑ pedala · setas viram e manobram · S agacha · Esc pausa', en: 'Space/W/↑ pedal · arrows steer and trick · S crouch · Esc pause', es: 'Espacio/W/↑ pedalea · flechas giran y hacen trucos · S agacha · Esc pausa' }
+  },
   { id: 'novo-2', status: 'soon', name: { pt: 'Em segredo', en: 'Top secret', es: 'En secreto' }, desc: { pt: 'Uma ideia maluca de cada vez.', en: 'One crazy idea at a time.', es: 'Una idea loca a la vez.' } }
 ];
