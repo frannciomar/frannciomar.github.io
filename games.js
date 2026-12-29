@@ -76,7 +76,7 @@ window.GAMES = [
   {
     id: 'canforge',
     status: 'beta',
-    build: '3.0',
+    build: '3.1',
     name: 'CANFORGE',
     url: 'canforge/',
     cta: { pt: 'Conhecer o jogo', en: 'Discover the game', es: 'Conocer el juego' },
