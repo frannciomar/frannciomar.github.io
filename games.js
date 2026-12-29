@@ -123,7 +123,7 @@ window.GAMES = [
   {
     id: 'skyscraper-downhill',
     status: 'beta',
-    build: '2.0',
+    build: '3.0',
     name: 'Skyscraper Extreme Downhill',
     url: 'skyscraperdownhill/',
     cta: { pt: 'Conhecer o jogo', en: 'Discover the game', es: 'Conocer el juego' },
