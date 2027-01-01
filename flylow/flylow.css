@@ -5,7 +5,7 @@ body.fly{--or:#d3122a;--or2:#ff4a5e;--cy:#f1d9a8;--ink:#0a0708;--ink2:#141012;--
 .fly .media.teaser video{opacity:1}
 .fly button.tap{cursor:pointer;min-height:44px}
 .fly h1{font:900 italic clamp(52px,14vw,96px)/1 var(--f);text-align:center;margin:0}
-.fly h1 em{color:var(--or);font-style:italic}
+.fly h1 em{display:block;color:var(--or);font-style:italic;font-size:.34em;letter-spacing:.06em;margin-top:.15em}
 .fly .tag{font:800 italic clamp(22px,5.5vw,34px)/1.15 var(--f);text-align:center;margin:8px 0}
 .fly .copy .sub{margin-inline:auto;text-align:center}
 .fly .facts{justify-content:center}
