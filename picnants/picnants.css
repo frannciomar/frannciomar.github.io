@@ -16,6 +16,6 @@ body.fry{--or:#45b52a;--or2:#a4ea4a;--cy:#ffd84a;--ink:#2b1608;--ink2:#38200f;--
 .gallery img{width:100%;height:auto;border-radius:12px;border:1.5px solid var(--line)}
 .gallery figcaption{color:var(--mut);font-size:14px;margin-top:6px;text-align:center}
 .banner{margin:24px auto}.banner img{display:block;width:100%;height:auto;border-radius:16px}
-@media (min-width:700px){.gallery{grid-template-columns:repeat(3,1fr)}.fry .cta{grid-template-columns:repeat(2,minmax(0,300px))}}
+@media (min-width:700px){.gallery{grid-template-columns:repeat(4,1fr)}.fry .cta{grid-template-columns:repeat(2,minmax(0,300px))}}
 @media (min-width:900px){.fry .hero .media{width:min(100%,calc(80svh * .462),390px)}}
 @media (max-width:899px){.fry .hero .copy{order:-1}}
