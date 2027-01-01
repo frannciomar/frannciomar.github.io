@@ -33,7 +33,7 @@ window.GAMES = [
     build: 11,
     url: 'https://frannciomar.github.io/flylow/',
     cta: { pt: 'Conhecer o jogo', en: 'Discover the game', es: 'Conocer el juego' },
-    shots: ['assets/img/flylow-1.webp', 'assets/img/flylow-2.webp', 'assets/img/flylow-3.webp'],
+    shots: ['assets/img/flylow-1.webp?v=11', 'assets/img/flylow-2.webp?v=11', 'assets/img/flylow-3.webp?v=11'],
     desc: {
       pt: 'Moto em primeira pessoa numa volta ao mundo de 2.000 km: nascer do sol na serra, deserto, Golden Gate, Nova York na chuva, aurora, Alpes, Paris, pirâmides, Himalaia e Japão. Sem HUD: só você, a moto e a estrada, com as suas músicas no painel se quiser.',
       en: 'First-person motorcycle on a 2,000 km trip around the world: sunrise on the mountain pass, desert, Golden Gate, rainy New York, aurora, the Alps, Paris, the pyramids, the Himalaya and Japan. No HUD: just you, the bike and the road, with your own songs on the dash if you like.',
