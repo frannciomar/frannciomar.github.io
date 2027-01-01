@@ -139,12 +139,12 @@ window.GAMES = [
   {
     id: 'picnants',
     status: 'beta',
-    build: '5.2',
-    pill: 'v5.2', // texto do selo no lugar de "BETA 5.2"
+    build: '6.1',
+    pill: 'v6.1', // texto do selo no lugar de "BETA 6.1"
     name: 'Picnants: Snack Spin',
     url: 'picnants/',
     cta: { pt: 'Conhecer o jogo', en: 'Discover the game', es: 'Conocer el juego' },
-    shots: ['assets/img/picnants-1.webp?v=5', 'assets/img/picnants-2.webp?v=3', 'assets/img/picnants-3.webp?v=3'],
+    shots: ['assets/img/picnants-1.webp?v=6', 'assets/img/picnants-2.webp?v=3', 'assets/img/picnants-3.webp?v=3'],
     desc: { pt: 'Um puzzle de blocos num formigueiro: as formigas trazem a comida, você gira a torre, encaixa as peças e completa os anéis. Sem fases: um jogo sem fim que vai acelerando.', en: 'A block puzzle inside an ant nest: the ants bring the food, you spin the tower, fit the pieces and clear the rings. No levels: one endless game that keeps speeding up.', es: 'Un puzle de bloques en un hormiguero: las hormigas traen la comida, tú giras la torre, encajas las piezas y completas los anillos. Sin niveles: una partida sin fin que se acelera.' },
     touch: { pt: 'arraste para girar a torre · toque gira a peça · deslize para baixo para soltar', en: 'drag to spin the tower · tap to rotate the piece · swipe down to drop', es: 'arrastra para girar la torre · toca para girar la pieza · desliza hacia abajo para soltar' }
   },
