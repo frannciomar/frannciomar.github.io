@@ -1,0 +1,21 @@
+/* PICNANTS — por cima de ../assets/site.css: formigueiro, terra e verde */
+body.fry{--or:#45b52a;--or2:#a4ea4a;--cy:#ffd84a;--ink:#2b1608;--ink2:#38200f;--ink3:#472a15;--line:#6b4325;--mut:#e6cdb0}
+.fry .badge{color:#fff}
+.fry .media{aspect-ratio:390/844;width:min(100%,calc(66svh * .462),390px)}
+.fry .media.teaser video{opacity:1}
+.fry button.tap{cursor:pointer;min-height:44px}
+.fry h1{margin:0;text-align:center}
+.fry h1 img{width:min(94%,420px);height:auto;display:block;margin:0 auto 10px}
+.fry .tag{font:800 clamp(21px,5.2vw,32px)/1.2 var(--f);text-align:center;margin:8px 0}
+.fry .copy .sub{margin-inline:auto;text-align:center}
+.fry .facts{justify-content:center}
+.fry .news{margin-top:18px}
+.fry .btn.play{background:linear-gradient(180deg,#a4ea4a,#45b52a);border-color:#d8ff9a;color:#0f2a06;box-shadow:0 10px 30px rgba(69,181,42,.35);max-width:460px;margin-inline:auto}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:auto;border-radius:12px;border:1.5px solid var(--line)}
+.gallery figcaption{color:var(--mut);font-size:14px;margin-top:6px;text-align:center}
+.banner{margin:24px auto}.banner img{display:block;width:100%;height:auto;border-radius:16px}
+@media (min-width:700px){.gallery{grid-template-columns:repeat(3,1fr)}.fry .cta{grid-template-columns:repeat(2,minmax(0,300px))}}
+@media (min-width:900px){.fry .hero .media{width:min(100%,calc(80svh * .462),390px)}}
+@media (max-width:899px){.fry .hero .copy{order:-1}}

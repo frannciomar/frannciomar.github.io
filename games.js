@@ -136,5 +136,16 @@ window.GAMES = [
     touch: { pt: 'segure para pedalar · arraste para virar · solte para frear · no ar: arraste = manobra · toque no painel = menu', en: 'hold to pedal · drag to steer · release to brake · in the air: drag = trick · tap the dash = menu', es: 'mantén para pedalear · arrastra para girar · suelta para frenar · en el aire: arrastra = truco · toca el panel = menú' },
     keys: { pt: 'Espaço/W/↑ pedala · setas viram e manobram · S agacha · Esc pausa', en: 'Space/W/↑ pedal · arrows steer and trick · S crouch · Esc pause', es: 'Espacio/W/↑ pedalea · flechas giran y hacen trucos · S agacha · Esc pausa' }
   },
+  {
+    id: 'picnants',
+    status: 'beta',
+    build: '1.0',
+    name: 'Picnants: Snack Spin',
+    url: 'picnants/',
+    cta: { pt: 'Conhecer o jogo', en: 'Discover the game', es: 'Conocer el juego' },
+    shots: ['assets/img/picnants-1.webp', 'assets/img/picnants-2.webp', 'assets/img/picnants-3.webp'],
+    desc: { pt: 'Um puzzle de blocos num formigueiro: as formigas trazem a comida, você gira a torre, encaixa as peças e completa os anéis. Sem fases: um jogo sem fim que vai acelerando. Versão beta.', en: 'A block puzzle inside an ant nest: the ants bring the food, you spin the tower, fit the pieces and clear the rings. No levels: one endless game that keeps speeding up. Beta version.', es: 'Un puzle de bloques en un hormiguero: las hormigas traen la comida, tú giras la torre, encajas las piezas y completas los anillos. Sin niveles: una partida sin fin que se acelera. Versión beta.' },
+    touch: { pt: 'arraste para girar a torre · toque gira a peça · deslize para baixo para soltar', en: 'drag to spin the tower · tap to rotate the piece · swipe down to drop', es: 'arrastra para girar la torre · toca para girar la pieza · desliza hacia abajo para soltar' }
+  },
   { id: 'novo-2', status: 'soon', name: { pt: 'Em segredo', en: 'Top secret', es: 'En secreto' }, desc: { pt: 'Uma ideia maluca de cada vez.', en: 'One crazy idea at a time.', es: 'Una idea loca a la vez.' } }
 ];
