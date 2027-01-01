@@ -5,7 +5,7 @@ body.fry{--or:#b84a62;--or2:#e88ea0;--cy:#f4c6a0;--ink:#1a0f10;--ink2:#241517;--
 .fry .media.teaser video{opacity:1}
 .fry button.tap{cursor:pointer;min-height:44px}
 .fry h1{margin:0;text-align:center}
-.fry h1 img{width:min(86%,380px);height:auto;display:block;margin:0 auto -6%}
+.fry h1 img{width:min(86%,380px);height:auto;display:block;margin:0 auto 4px}
 .fry .tag{font:800 clamp(21px,5.2vw,32px)/1.2 var(--f);text-align:center;margin:8px 0}
 .fry .copy .sub{margin-inline:auto;text-align:center}
 .fry .facts{justify-content:center}
