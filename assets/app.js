@@ -92,7 +92,7 @@
       if (g.status === 'soon') return '<article class="card ph"><h3>' + esc(L(g.name)) + '</h3><p>' + esc(L(g.desc)) + '</p><span class="pill soon">' + t('g.soon') + '</span>' + MTN + '</article>';
       var url = esc(g.url || S.GAME_URL || '#'), name = esc(L(g.name));
       var st2 = g.status || 'beta', pill = st2 === 'alpha' ? t('g.alpha') : st2.toUpperCase(), cta = g.cta ? esc(L(g.cta)) : t('g.play'), alt = g.shotAlt ? esc(L(g.shotAlt)) : t('g.shot');
-      return '<article class="card game ' + esc(st2) + '"><h3>' + name + ' <span class="pill">' + esc(pill) + (g.build ? ' ' + esc(g.build) : '') + '</span></h3>' +
+      return '<article class="card game ' + esc(st2) + '"><h3>' + name + ' <span class="pill"' + (g.pill ? ' style="text-transform:none"' : '') + '>' + (g.pill ? esc(g.pill) : esc(pill) + (g.build ? ' ' + esc(g.build) : '')) + '</span></h3>' +
         '<a class="shots" href="' + url + '" aria-label="' + cta + ' — ' + name + '">' + (g.shots || []).slice(0, 3).map(function (s, i) { return '<img src="' + esc(s) + '" width="412" height="860" loading="lazy" decoding="async" alt="' + alt + ' ' + (i + 1) + ' — ' + name + '">'; }).join('') + '</a>' +
         '<p>' + esc(L(g.desc)) + '</p><ul class="mini">' + (g.touch ? '<li><b>' + t('g.touch') + '</b>' + esc(L(g.touch)) + '</li>' : '') + (g.keys ? '<li><b>' + t('g.keys') + '</b>' + esc(L(g.keys)) + '</li>' : '') + '</ul>' +
         '<a class="btn play" style="min-height:58px;font-size:24px" href="' + url + '">' + cta + '</a></article>';
