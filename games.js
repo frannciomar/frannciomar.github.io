@@ -139,8 +139,8 @@ window.GAMES = [
   {
     id: 'picnants',
     status: 'beta',
-    build: '6.1',
-    pill: 'v6.1', // texto do selo no lugar de "BETA 6.1"
+    build: '6.2',
+    pill: 'v6.2', // texto do selo no lugar de "BETA 6.1"
     name: 'Picnants: Snack Spin',
     url: 'picnants/',
     cta: { pt: 'Conhecer o jogo', en: 'Discover the game', es: 'Conocer el juego' },
